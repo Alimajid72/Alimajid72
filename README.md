@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ali Majid</h1>
-<h3 align="center">AI Engineer | AI agents, LLM chatbots, Machine Learning &amp; NLP</h3>
+<h3 align="center">Data Scientist &amp; AI Engineer | AI agents, LLM chatbots, Machine Learning &amp; NLP</h3>
 
 - 🔭 I’m currently working on **AI agents and LLM chatbots**, e.g. [My Laptop Agent](https://github.com/Alimajid72/my-laptop-agent)
 
@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [github.com/Alimajid72](https://github.com/Alimajid72?tab=repositories)
 
-- 💬 Ask me about **AI Engineering | Machine Learning | NLP**
+- 💬 Ask me about **Data Science | AI Engineering | Machine Learning | NLP**
 
 - 📫 How to reach me **majidali12145@gmail.com**
 
