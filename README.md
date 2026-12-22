@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ali Majid Solangi</h1>
+<h1 align="center">Hi 👋, I'm Ali Majid</h1>
 <h3 align="center">AI Engineer | AI agents, LLM chatbots, Machine Learning &amp; NLP</h3>
 
 - 🔭 I’m currently working on **AI agents and LLM chatbots**, e.g. [My Laptop Agent](https://github.com/Alimajid72/my-laptop-agent)
