@@ -19,7 +19,6 @@
 |---|---|---|
 | [My Laptop Agent](https://majid-ali-berlin.vercel.app/projects/my-laptop-agent) | Node.js, Express, Gemini tool calling, MuPDF | The model only picks from tools I wrote, so every step can be checked before it runs |
 | [AI Document Assistant](https://majid-ali-berlin.vercel.app/projects/ai-document-assistant) | Python, FastAPI, Gemini, Tesseract, OpenCV | Rules and code check the numbers and quotes, because a language model can be wrong |
-| [Document Desk](https://majid-ali-berlin.vercel.app/projects/document-desk) | n8n, FastAPI, Docker, OCR | The workflow stays visible, and fixed rules give the same result every time |
 | [Mobile Shop Support Chatbot](https://majid-ali-berlin.vercel.app/projects/shop-support-chatbot) | Python, Streamlit, Gemini | The AI may use only the price list, and a search takes over when it is down |
 | [AI Customer Support Assistant](https://majid-ali-berlin.vercel.app/projects/ai-customer-support-assistant) | Node.js, Express, Gemini or Claude | The provider can be changed, and the server fills in products and prices |
 | [Identifying Harmful Exposure in Text](https://majid-ali-berlin.vercel.app/projects/identifying-harmful-exposure-in-text) | RoBERTa, BERT, MentalBERT, VADER | Pre-trained models can be fine-tuned with only 800 labelled posts |
