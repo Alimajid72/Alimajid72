@@ -17,17 +17,17 @@
 
 | Project | Built with | Main reason |
 |---|---|---|
-| [My Laptop Agent](https://majid-ali-portfolio.netlify.app/projects/my-laptop-agent) | Node.js, Express, Gemini tool calling, MuPDF | The model only picks from tools I wrote, so every step can be checked before it runs |
-| [AI Document Assistant](https://majid-ali-portfolio.netlify.app/projects/ai-document-assistant) | Python, FastAPI, Gemini, Tesseract, OpenCV | Rules and code check the numbers and quotes, because a language model can be wrong |
-| [Document Desk](https://majid-ali-portfolio.netlify.app/projects/document-desk) | n8n, FastAPI, Docker, OCR | The workflow stays visible, and fixed rules give the same result every time |
-| [Mobile Shop Support Chatbot](https://majid-ali-portfolio.netlify.app/projects/shop-support-chatbot) | Python, Streamlit, Gemini | The AI may use only the price list, and a search takes over when it is down |
-| [AI Customer Support Assistant](https://majid-ali-portfolio.netlify.app/projects/ai-customer-support-assistant) | Node.js, Express, Gemini or Claude | The provider can be changed, and the server fills in products and prices |
-| [Identifying Harmful Exposure in Text](https://majid-ali-portfolio.netlify.app/projects/identifying-harmful-exposure-in-text) | RoBERTa, BERT, MentalBERT, VADER | Pre-trained models can be fine-tuned with only 800 labelled posts |
-| [Clothing Image Classification](https://majid-ali-portfolio.netlify.app/projects/clothing-image-classification) | Neural network | It learns shapes from the pictures itself, tested on 10,000 unseen images |
-| [Pneumonia Detection](https://majid-ali-portfolio.netlify.app/projects/pneumonia-detection) | TensorFlow, Keras, CNN | A CNN suits picture patterns, augmentation and dropout work against overfitting |
-| [NLP Text Classification](https://majid-ali-portfolio.netlify.app/projects/nlp-text-classification) | TF-IDF, Word2Vec, BERT | Three ways to turn text into numbers, compared from simple to advanced |
-| [Customer Churn Prediction](https://majid-ali-portfolio.netlify.app/projects/customer-churn-prediction) | Scikit-learn, XGBoost | ROC-AUC and cross-validation, because few customers leave and accuracy would mislead |
-| [Customer Segmentation](https://majid-ali-portfolio.netlify.app/projects/customer-segmentation) | K-Means, PCA | No labels exist, so similar customers are grouped and shown in one chart |
+| [My Laptop Agent](https://majid-ali-berlin.vercel.app/projects/my-laptop-agent) | Node.js, Express, Gemini tool calling, MuPDF | The model only picks from tools I wrote, so every step can be checked before it runs |
+| [AI Document Assistant](https://majid-ali-berlin.vercel.app/projects/ai-document-assistant) | Python, FastAPI, Gemini, Tesseract, OpenCV | Rules and code check the numbers and quotes, because a language model can be wrong |
+| [Document Desk](https://majid-ali-berlin.vercel.app/projects/document-desk) | n8n, FastAPI, Docker, OCR | The workflow stays visible, and fixed rules give the same result every time |
+| [Mobile Shop Support Chatbot](https://majid-ali-berlin.vercel.app/projects/shop-support-chatbot) | Python, Streamlit, Gemini | The AI may use only the price list, and a search takes over when it is down |
+| [AI Customer Support Assistant](https://majid-ali-berlin.vercel.app/projects/ai-customer-support-assistant) | Node.js, Express, Gemini or Claude | The provider can be changed, and the server fills in products and prices |
+| [Identifying Harmful Exposure in Text](https://majid-ali-berlin.vercel.app/projects/identifying-harmful-exposure-in-text) | RoBERTa, BERT, MentalBERT, VADER | Pre-trained models can be fine-tuned with only 800 labelled posts |
+| [Clothing Image Classification](https://majid-ali-berlin.vercel.app/projects/clothing-image-classification) | Neural network | It learns shapes from the pictures itself, tested on 10,000 unseen images |
+| [Pneumonia Detection](https://majid-ali-berlin.vercel.app/projects/pneumonia-detection) | TensorFlow, Keras, CNN | A CNN suits picture patterns, augmentation and dropout work against overfitting |
+| [NLP Text Classification](https://majid-ali-berlin.vercel.app/projects/nlp-text-classification) | TF-IDF, Word2Vec, BERT | Three ways to turn text into numbers, compared from simple to advanced |
+| [Customer Churn Prediction](https://majid-ali-berlin.vercel.app/projects/customer-churn-prediction) | Scikit-learn, XGBoost | ROC-AUC and cross-validation, because few customers leave and accuracy would mislead |
+| [Customer Segmentation](https://majid-ali-berlin.vercel.app/projects/customer-segmentation) | K-Means, PCA | No labels exist, so similar customers are grouped and shown in one chart |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
